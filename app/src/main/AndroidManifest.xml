@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Put finished files in Downloads (Android 9 and older; newer versions need no permission for it). -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <!-- No internet permission: the app cannot send or fetch anything. -->
+
+    <application
+        android:label="MT24 Grapheion"
+        android:icon="@mipmap/icon"
+        android:theme="@style/App"
+        android:supportsRtl="true"
+        android:allowBackup="false"
+        android:taskAffinity="">
+
+        <!-- WebView sends no usage statistics from this app. -->
+        <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Lets another app read one finished file, when the person opens or sends it. -->
+        <provider
+            android:name=".OneFile"
+            android:authorities="io.github.mt24learning.grapheion.file"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>
