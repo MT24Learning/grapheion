@@ -4,7 +4,7 @@ An app for Android and computers that turns a few answers into a finished CV, le
 
 **Page, with the real app to try:** https://mt24learning.github.io/grapheion/
 
-![Three finished CVs beside the words: You write the facts. It sets the page.](site/og-image.png)
+![Grapheion as a drop of ink, with finished CVs and letters going round it](site/cover.jpg)
 
 *Grapheion* (γραφεῖον) was the writing office of Greek and Roman Egypt, where documents were drawn up and kept.
 
